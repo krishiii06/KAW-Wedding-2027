@@ -226,6 +226,40 @@ details.more[open]>summary::before{content:"–"}
 .upnext li.big .up-what b{font-family:var(--serif);font-size:21px}
 @media (max-width:640px){.upnext li{grid-template-columns:1fr auto}.up-when{grid-column:1/-1}}
 
+/* ── design / production / invites tabs ── */
+.lead+.dcard{margin-top:22px}
+.dcard{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--cf);border-radius:16px;padding:16px 20px;margin-bottom:14px}
+.dhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.dname{font-family:var(--serif);font-size:25px;font-weight:600;line-height:1.15}
+.dwhen{font-size:14px;color:var(--muted)}
+.dchips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.dnote{font-size:15px;color:var(--ink-2);margin:10px 0 0;max-width:720px}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+.shots.one{grid-template-columns:1fr}
+.shot{margin:0;display:block;text-decoration:none;color:inherit}
+.shot img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--soft)}
+.shot figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.shot:hover img{border-color:var(--brass-2)}
+.noshots{margin-top:14px;border:1.5px dashed #D8CCB9;border-radius:12px;padding:14px 16px;font-size:14px;color:var(--muted)}
+@media (max-width:600px){.shots{grid-template-columns:1fr}.dname{font-size:23px}}
+.prow{display:grid;grid-template-columns:190px 1fr auto;gap:6px 16px;align-items:start;padding:14px 4px;border-bottom:1px solid var(--line)}
+.popts{display:grid;gap:8px}
+.popt{font-weight:650}
+.popt span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+.popt a{color:var(--brass);text-decoration:none;font-weight:600}
+.popt a:hover{text-decoration:underline}
+.popt .or{display:inline;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-right:6px}
+@media (max-width:640px){.prow{grid-template-columns:1fr auto}.prow .trole{grid-column:1/-1}}
+.gifwrap{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:24px;align-items:start;margin-top:8px}
+.gifwrap .shot img,.gifwrap img{display:block;width:100%;height:auto;aspect-ratio:1080/1396;object-fit:contain;border-radius:14px;border:1px solid var(--line);background:var(--soft)}
+@media (max-width:760px){.gifwrap{grid-template-columns:1fr}}
+.pages{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+.pages.two{grid-template-columns:repeat(2,minmax(0,300px))}
+.pages .shot img{aspect-ratio:auto;object-fit:contain}
+@media (max-width:760px){.pages,.pages.two{grid-template-columns:1fr 1fr}}
+@media (max-width:460px){.pages,.pages.two{grid-template-columns:1fr}}
+.vhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:26px}
+.vhead h4{margin:0}
 /* ── vendor tabs: profile ── */
 .profile{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:10px}
 .mono{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:34px;font-weight:600;color:var(--brass);background:var(--card);border:1px solid var(--brass-bd);box-shadow:0 0 0 5px var(--brass-bg)}
@@ -313,6 +347,9 @@ details.acc[open] .chev{transform:rotate(180deg)}
 .box.in{border-color:var(--done-bd);background:#FAFDF8}.box.in h4{color:var(--done)}
 .box.in li::before{content:"✓";font-size:12px;top:1px;color:var(--done)}
 .box.out{border-color:#EBC9C6;background:#FFFBFA}.box.out h4{color:#9B3A35}
+.box.opt{border-color:var(--brass-bd);background:var(--brass-bg)}.box.opt h4{color:var(--brass)}
+.box.opt li::before{content:"+";font-size:13px;top:0;color:var(--brass)}
+.opt-note{font-size:13.5px;color:var(--ink-2);line-height:1.5;margin:0 0 10px}
 .box.out li::before{content:"×";color:#B4504A;font-size:15px;top:-2px}
 .ttable{width:100%;border-collapse:collapse;font-size:14.5px}
 .ttable th{text-align:left;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:8px 10px;border-bottom:1px solid var(--line)}
@@ -554,6 +591,8 @@ footer .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
   <symbol id="i-pen" viewBox="0 0 24 24"><path d="M15 4.5l4.5 4.5L9.5 19H5v-4.5z"/><path d="M12.8 6.8l4.4 4.4"/></symbol>
   <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8.5h3.2L9 6h6l1.8 2.5H20V19H4z"/><circle cx="12" cy="13.5" r="3.3"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-4 6 4v11"/><path d="M10 20v-5h4v5"/></symbol>
   <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="1.5"/><path d="M3 10h18M12 10v10"/><path d="M12 10c-1.6-3.6-6-4.2-6-1.6 0 1.4 2.5 1.6 6 1.6zM12 10c1.6-3.6 6-4.2 6-1.6 0 1.4-2.5 1.6-6 1.6z"/></symbol>
   <symbol id="i-hanger" viewBox="0 0 24 24"><path d="M10 6.5a2 2 0 1 1 2 2v1.6"/><path d="M12 10.1L3.5 16.5c-.7.5-.3 1.5.5 1.5h16c.8 0 1.2-1 .5-1.5z"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
@@ -589,6 +628,9 @@ footer .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" id="t-plan" data-tab="plan" aria-controls="tab-plan" aria-selected="true"><span class="ti"><svg class="i"><use href="#i-cal"/></svg></span><span><span class="tt">The plan</span><span class="ts">Events, venues, team</span></span></button>
     <button class="tab" role="tab" id="t-todo" data-tab="todo" aria-controls="tab-todo" aria-selected="false" tabindex="-1"><span class="ti"><svg class="i"><use href="#i-check"/></svg></span><span><span class="tt">Decisions &amp; to-dos</span><span class="ts">What's left, who's on it</span></span></button>
+    <button class="tab" role="tab" id="t-design" data-tab="design" aria-controls="tab-design" aria-selected="false" tabindex="-1"><span class="ti"><svg class="i"><use href="#i-image"/></svg></span><span><span class="tt">Design</span><span class="ts">How each event looks</span></span></button>
+    <button class="tab" role="tab" id="t-production" data-tab="production" aria-controls="tab-production" aria-selected="false" tabindex="-1"><span class="ti"><svg class="i"><use href="#i-build"/></svg></span><span><span class="tt">Production</span><span class="ts">Who builds it, options</span></span></button>
+    <button class="tab" role="tab" id="t-invites" data-tab="invites" aria-controls="tab-invites" aria-selected="false" tabindex="-1"><span class="ti"><svg class="i"><use href="#i-mail"/></svg></span><span><span class="tt">Invites</span><span class="ts">Digital and printed</span></span></button>
     <button class="tab" role="tab" id="t-outfits" data-tab="outfits" aria-controls="tab-outfits" aria-selected="false" tabindex="-1"><span class="ti"><svg class="i"><use href="#i-hanger"/></svg></span><span><span class="tt">Outfits</span><span class="ts">Who wears what</span></span></button>
     <button class="tab" role="tab" id="t-gifts" data-tab="gifts" aria-controls="tab-gifts" aria-selected="false" tabindex="-1"><span class="ti"><svg class="i"><use href="#i-gift"/></svg></span><span><span class="tt">Return gifts</span><span class="ts">Options for each event</span></span></button>
     <button class="tab" role="tab" id="t-shimna" data-tab="shimna" aria-controls="tab-shimna" aria-selected="false" tabindex="-1"><span class="ti"><svg class="i"><use href="#i-pen"/></svg></span><span><span class="tt">Shimna</span><span class="ts">Design + inspiration</span></span></button>
@@ -883,6 +925,172 @@ footer .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(
 
   <p class="sub" style="margin-top:24px">Something wrong or missing? Tell me and I'll fix it here, so everyone is looking at the same list.</p>
 </section>
+
+<section class="page" id="tab-design" role="tabpanel" aria-labelledby="t-design" hidden>
+  <div class="head-row">
+    <div>
+      <p class="kicker">For everyone</p>
+      <h2>Design</h2>
+    </div>
+    <button class="copy" data-copy="design"><svg class="i"><use href="#i-link"/></svg><span>Copy link to this tab</span></button>
+  </div>
+  <div class="lead">
+    <p>How each event is going to look, with a picture or two from the designs so far. Tap a picture to open it full size. Shimna's working notes and measurements stay on <a href="#shimna" style="color:var(--brass);font-weight:650">her tab</a>.</p>
+  </div>
+  <div class="dcard e-eng">
+    <div class="dhead"><span class="dname">Engagement</span><span class="dwhen">Fri, Feb 12 · House of Aiva, Glasshouse</span></div>
+    <div class="dchips"><span class="chip st-done">✓ Design final</span><span class="chip ev">By Shimna</span></div>
+    <p class="dnote">Daylight, jasmine white with pinks and greens, working with the glass and the trees.</p>
+    <div class="shots"><a class="shot" href="https://drive.google.com/file/d/176mxSaRYrc6WUuC1tyg1qt4IPhzqmupe/view" target="_blank" rel="noopener"><figure style="margin:0"><img src="https://drive.google.com/thumbnail?id=176mxSaRYrc6WUuC1tyg1qt4IPhzqmupe&amp;sz=w1200" alt="The glasshouse, set for the ceremony" loading="lazy" referrerpolicy="no-referrer"><figcaption>The glasshouse, set for the ceremony ↗</figcaption></figure></a><a class="shot" href="https://drive.google.com/file/d/18wG_R-7IgjFkAwZ_OmKKEhTV8NIQ8qzy/view" target="_blank" rel="noopener"><figure style="margin:0"><img src="https://drive.google.com/thumbnail?id=18wG_R-7IgjFkAwZ_OmKKEhTV8NIQ8qzy&amp;sz=w1200" alt="The tree and the ritual setup" loading="lazy" referrerpolicy="no-referrer"><figcaption>The tree and the ritual setup ↗</figcaption></figure></a></div>
+    <div class="links"><a class="lnk out" href="https://drive.google.com/drive/folders/1DLTZ9kpX6kZ0D2rMLyMvr-SahawgoSlM" target="_blank" rel="noopener"><svg class="i"><use href="#i-folder"/></svg>All designs for this event</a><a class="lnk out" href="https://www.cosmos.so/krishnaaa6/decor/engagement" target="_blank" rel="noopener"><svg class="i"><use href="#i-image"/></svg>My references</a></div>
+  </div>
+  <div class="dcard e-kod">
+    <div class="dhead"><span class="dname">Pellikoduku</span><span class="dwhen">Sun, Feb 21 · Thathayya's house, Jubilee Hills</span></div>
+    <div class="dchips"><span class="chip ev">Light touch</span><span class="chip st-tbc">Nothing designed yet</span></div>
+    <p class="dnote">Gentle styling at home: the entrance, the doorway and the ritual corner.</p>
+    <div class="noshots">No images yet. I'll add them here as they come in.</div>
+    
+  </div>
+  <div class="dcard e-kut">
+    <div class="dhead"><span class="dname">Pellikuthuru</span><span class="dwhen">Mon, Feb 22 · 10:02 am · Rhythm, the gazebo</span></div>
+    <div class="dchips"><span class="chip st-done">✓ Design final</span><span class="chip ev">By Shimna</span></div>
+    <p class="dnote">Small, emotional and just family. Two of the gazebo options:</p>
+    <div class="shots"><a class="shot" href="https://drive.google.com/file/d/1Y1FaagJwSnhYw8fY89uoDS5TLKtApJq8/view" target="_blank" rel="noopener"><figure style="margin:0"><img src="https://drive.google.com/thumbnail?id=1Y1FaagJwSnhYw8fY89uoDS5TLKtApJq8&amp;sz=w1200" alt="Gazebo · option 1" loading="lazy" referrerpolicy="no-referrer"><figcaption>Gazebo · option 1 ↗</figcaption></figure></a><a class="shot" href="https://drive.google.com/file/d/1sEIlhgvCll2O4gUzAx4nl3o9BoV4eD8z/view" target="_blank" rel="noopener"><figure style="margin:0"><img src="https://drive.google.com/thumbnail?id=1sEIlhgvCll2O4gUzAx4nl3o9BoV4eD8z&amp;sz=w1200" alt="Gazebo · option 2" loading="lazy" referrerpolicy="no-referrer"><figcaption>Gazebo · option 2 ↗</figcaption></figure></a></div>
+    <div class="links"><a class="lnk out" href="https://drive.google.com/drive/folders/1EqhIj-Ao_C7Hv0I0JVAzBKVJwz7kvxIC" target="_blank" rel="noopener"><svg class="i"><use href="#i-folder"/></svg>All options + material details</a><a class="lnk out" href="https://www.cosmos.so/krishnaaa6/decor/pellikuthuru" target="_blank" rel="noopener"><svg class="i"><use href="#i-image"/></svg>My references</a></div>
+  </div>
+  <div class="dcard e-nal">
+    <div class="dhead"><span class="dname">Haldi</span><span class="dwhen">Feb 22 afternoon or Feb 23 evening · Rhythm or La Paloma</span></div>
+    <div class="dchips"><span class="chip ev">About 60% designed</span><span class="chip ev">By Shimna</span><span class="chip st-tbc">Date to decide</span></div>
+    <p class="dnote">Marigold, turmeric and greens, close in spirit to a traditional Nalugu.</p>
+    <div class="shots"><a class="shot" href="https://drive.google.com/file/d/1iRZ6AYC8WIqgB30EVBbc2Up6kCl0uYgl/view" target="_blank" rel="noopener"><figure style="margin:0"><img src="https://drive.google.com/thumbnail?id=1iRZ6AYC8WIqgB30EVBbc2Up6kCl0uYgl&amp;sz=w1200" alt="The ritual stage" loading="lazy" referrerpolicy="no-referrer"><figcaption>The ritual stage ↗</figcaption></figure></a><a class="shot" href="https://drive.google.com/file/d/14JYmBkDlZQiFfi26o3OVW0W1yacdPVyV/view" target="_blank" rel="noopener"><figure style="margin:0"><img src="https://drive.google.com/thumbnail?id=14JYmBkDlZQiFfi26o3OVW0W1yacdPVyV&amp;sz=w1200" alt="The entrance" loading="lazy" referrerpolicy="no-referrer"><figcaption>The entrance ↗</figcaption></figure></a></div>
+    <div class="links"><a class="lnk out" href="https://drive.google.com/drive/folders/1XHHxIHga0xsMcRTH8xuCT4exxgb-gAIg" target="_blank" rel="noopener"><svg class="i"><use href="#i-folder"/></svg>All designs for this event</a><a class="lnk out" href="https://www.cosmos.so/krishnaaa6/decor/mangalsnanam-haldi" target="_blank" rel="noopener"><svg class="i"><use href="#i-image"/></svg>My references</a></div>
+  </div>
+  <div class="dcard e-car">
+    <div class="dhead"><span class="dname">Carnival</span><span class="dwhen">Mon, Feb 22 · from 5 pm · Rhythm, open lawn</span></div>
+    <div class="dchips"><span class="chip ev">My drafts</span><span class="chip st-due">◷ To Shimna Dec 27</span></div>
+    <p class="dnote">A Godavari village fair. These are my own layout drafts, before Shimna works on them.</p>
+    <div class="shots"><a class="shot" href="https://drive.google.com/file/d/113wzE7HRd4RmNKmVHKaaSFozi8jsTV89/view" target="_blank" rel="noopener"><figure style="margin:0"><img src="https://drive.google.com/thumbnail?id=113wzE7HRd4RmNKmVHKaaSFozi8jsTV89&amp;sz=w1200" alt="All the zones on one lawn" loading="lazy" referrerpolicy="no-referrer"><figcaption>All the zones on one lawn ↗</figcaption></figure></a><a class="shot" href="https://drive.google.com/file/d/1vyIr1SnfajPx5mmxuroN79ylBpAR3ca2/view" target="_blank" rel="noopener"><figure style="margin:0"><img src="https://drive.google.com/thumbnail?id=1vyIr1SnfajPx5mmxuroN79ylBpAR3ca2&amp;sz=w1200" alt="Bird's-eye view of the layout" loading="lazy" referrerpolicy="no-referrer"><figcaption>Bird's-eye view of the layout ↗</figcaption></figure></a></div>
+    <div class="links"><a class="lnk out" href="https://drive.google.com/drive/folders/1IjswrsyuuihzAgLyy0oen-Q06RccvHul" target="_blank" rel="noopener"><svg class="i"><use href="#i-folder"/></svg>All my Carnival drafts</a><a class="lnk out" href="https://www.cosmos.so/krishnaaa6/decor/carnival-mehendi" target="_blank" rel="noopener"><svg class="i"><use href="#i-image"/></svg>My references</a></div>
+  </div>
+  <div class="dcard e-pel">
+    <div class="dhead"><span class="dname">Wedding</span><span class="dwhen">Wed, Feb 24 · reception 7 pm · muhurtham 11:13 pm · Aina</span></div>
+    <div class="dchips"><span class="chip st-tbc">Design starts after Dec 27</span></div>
+    <p class="dnote">Calm and ethereal for 750 to 850 guests. Designs come once the Carnival is done.</p>
+    <div class="noshots">No images yet. I'll add them here as they come in.</div>
+    <div class="links"><a class="lnk out" href="https://www.cosmos.so/krishnaaa6/decor/pelli" target="_blank" rel="noopener"><svg class="i"><use href="#i-image"/></svg>My references</a></div>
+  </div>
+</section>
+
+<section class="page" id="tab-production" role="tabpanel" aria-labelledby="t-production" hidden>
+  <div class="head-row">
+    <div>
+      <p class="kicker">For everyone</p>
+      <h2>Production</h2>
+    </div>
+    <button class="copy" data-copy="production"><svg class="i"><use href="#i-link"/></svg><span>Copy link to this tab</span></button>
+  </div>
+  <div class="lead">
+    <p>Who builds each design on the day, and the options we're still weighing. Shimna designs, and a separate crew builds each event.</p>
+  </div>
+
+  <h3>Decor build, event by event</h3>
+  <div class="team">
+    <div class="prow"><div class="trole">Engagement<small>Fri, Feb 12</small></div><div class="popts">
+      <div class="popt"><span class="or">Option</span>Venu · Factory<span><a href="https://www.instagram.com/vfactory_/" target="_blank" rel="noopener">@vfactory_ ↗</a></span></div>
+      <div class="popt"><span class="or">Option</span>Vamshi Sunki · Samvid by Sunki<span><a href="https://www.instagram.com/samvidbysunki/" target="_blank" rel="noopener">@samvidbysunki ↗</a></span></div>
+      <div class="popt"><span>Comparing the final quotes, then confirming one</span></div>
+    </div><span class="chip st-due">◷ Decide by Dec 31</span></div>
+    <div class="prow"><div class="trole">Pellikuthuru<small>Mon, Feb 22</small></div><div class="popts">
+      <div class="popt"><span class="or">Option</span>Whoever builds the engagement</div>
+      <div class="popt"><span class="or">Option</span>Shikha &amp; Ranjana · Splendour Decor<span><a href="https://www.instagram.com/splendor.weddings/" target="_blank" rel="noopener">@splendor.weddings ↗</a> · already at Rhythm for the Carnival</span></div>
+    </div><span class="chip st-tbc">To confirm</span></div>
+    <div class="prow"><div class="trole">Haldi<small>Feb 22 or 23</small></div><div class="popts">
+      <div class="popt">Not picked yet<span>Easiest if it's the crew already working at that venue</span></div>
+    </div><span class="chip st-tbc">To decide</span></div>
+    <div class="prow"><div class="trole">Carnival<small>Mon, Feb 22</small></div><div class="popts">
+      <div class="popt">Shikha &amp; Ranjana · Splendour Decor<span><a href="https://www.instagram.com/splendor.weddings/" target="_blank" rel="noopener">@splendor.weddings ↗</a></span></div>
+    </div><span class="chip st-done">✓ Confirmed</span></div>
+    <div class="prow"><div class="trole">Wedding<small>Wed, Feb 24</small></div><div class="popts">
+      <div class="popt">Not picked yet<span>Same teams, or one package once Shimna's designs are done</span></div>
+    </div><span class="chip st-tbc">To decide</span></div>
+    <div class="prow"><div class="trole">Pellikoduku<small>Sun, Feb 21</small></div><div class="popts">
+      <div class="popt">Not picked yet<span>Light decor at the house: entrance, doorway, ritual corner</span></div>
+    </div><span class="chip st-tbc">To decide</span></div>
+    <div class="prow"><div class="trole">Vratham<small>Fri, Feb 26</small></div><div class="popts">
+      <div class="popt">Vishnu's family<span>Light, at the La Paloma clubhouse</span></div>
+    </div><span class="chip count">Family</span></div>
+  </div>
+  <p class="sub" style="margin-top:12px">Fewer crews means fewer handovers. Rhythm on Feb 22 is simplest with one crew for everything there.</p>
+
+  <h3>Everyone else making it happen</h3>
+  <div class="team">
+    <div class="prow"><div class="trole">Design<small>Every event</small></div><div class="popts">
+      <div class="popt">Shimna · Aisle Alchemy<span><a href="https://www.instagram.com/aisle_alchemy/" target="_blank" rel="noopener">@aisle_alchemy ↗</a></span></div>
+    </div><a class="tgo" href="#shimna">Her tab →</a></div>
+    <div class="prow"><div class="trole">Carnival fun<small>Mon, Feb 22</small></div><div class="popts">
+      <div class="popt">Gamology, a Kolatam group, live stalls<span>Games, Kolatam, food and gift stalls</span></div>
+    </div><span class="chip st-tbc">To book</span></div>
+    <div class="prow"><div class="trole">Hyderabad buying<small>Engagement</small></div><div class="popts">
+      <div class="popt">Vamshi<span>Everything we buy or rent in Hyderabad</span></div>
+    </div><span class="chip st-tbc">Confirm for Feb 12</span></div>
+  </div>
+  <p class="sub" style="margin-top:12px">Every open decision, with dates, is on <a href="#todo" style="color:var(--brass);font-weight:650">Decisions &amp; to-dos</a>.</p>
+</section>
+
+<section class="page" id="tab-invites" role="tabpanel" aria-labelledby="t-invites" hidden>
+  <div class="head-row">
+    <div>
+      <p class="kicker">For everyone</p>
+      <h2>Invites</h2>
+    </div>
+    <button class="copy" data-copy="invites"><svg class="i"><use href="#i-link"/></svg><span>Copy link to this tab</span></button>
+  </div>
+  <div class="lead">
+    <p>The digital invite is ready to send. The printed one is still being designed, so the versions below are earlier drafts kept for reference.</p>
+  </div>
+
+  <h3 id="digital-invite">Digital invite</h3>
+  <div class="gifwrap">
+    <a class="shot" href="invites/TwoShores_invite_24s_HD.gif" target="_blank" rel="noopener"><img src="invites/TwoShores_invite_24s_HD.gif" alt="Animated digital invite for Krishna Sravanthi and Vishnu, six pages" width="1080" height="1396" loading="lazy"></a>
+    <div>
+      <div class="dchips" style="margin-top:0"><span class="chip st-done">✓ Ready</span><span class="chip ev">6 pages · 24 seconds</span></div>
+      <ul class="notes" style="margin-top:14px">
+        <li>It began by the Pacific: our save the date.</li>
+        <li>Westwood, Los Angeles, where we met.</li>
+        <li>The blessing, with both our names in Telugu.</li>
+        <li>Her home and his home, with the muhurtham: 11:13 pm, Wed, Feb 24 at Aina.</li>
+        <li>The celebrations: Haldi and the Carnival on Feb 22 at Rhythm, the wedding on Feb 24 at Aina.</li>
+        <li>With love from both our families.</li>
+      </ul>
+      <div class="links"><a class="lnk out" href="invites/TwoShores_invite_24s_HD.gif" download><svg class="i"><use href="#i-image"/></svg>Download the GIF</a></div>
+    </div>
+  </div>
+
+  <h3 id="printed-invite">Printed invite</h3>
+  <div class="dchips" style="margin-top:-4px"><span class="chip st-tbc">Final design · TBD</span></div>
+  <p class="dnote">Nothing here is final. These are the versions so far, so the printer and family can see where it's heading.</p>
+
+  <div class="vhead"><h4>Earlier version · The river</h4><span class="chip ev">Fabric envelope + 2 pages</span></div>
+  <div class="pages">
+    <a class="shot" href="invites/envelope.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="invites/envelope.jpg" alt="The envelope: embroidered fabric, thread and a bell" loading="lazy"><figcaption>The envelope: embroidered fabric, thread and a bell</figcaption></figure></a>
+    <a class="shot" href="invites/river-page-1.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="invites/river-page-1.jpg" alt="Page 1: the blessing, our names and our families" loading="lazy"><figcaption>Page 1: the blessing, our names and our families</figcaption></figure></a>
+    <a class="shot" href="invites/river-page-2.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="invites/river-page-2.jpg" alt="Page 2: the celebrations, event by event" loading="lazy"><figcaption>Page 2: the celebrations, event by event</figcaption></figure></a>
+  </div>
+  <p class="sub" style="margin-top:14px">The artwork on its own, without the text:</p>
+  <div class="pages two">
+    <a class="shot" href="invites/river-page-1-artwork.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="invites/river-page-1-artwork.jpg" alt="Page 1 artwork" loading="lazy"><figcaption>Page 1 artwork</figcaption></figure></a>
+    <a class="shot" href="invites/river-page-2-artwork.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="invites/river-page-2-artwork.jpg" alt="Page 2 artwork" loading="lazy"><figcaption>Page 2 artwork</figcaption></figure></a>
+  </div>
+
+  <div class="vhead"><h4>Earlier version · The scroll</h4><span class="chip ev">One page</span></div>
+  <div class="pages">
+    <a class="shot" href="invites/scroll-invite.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="invites/scroll-invite.jpg" alt="The scroll, with the engagement on it" loading="lazy"><figcaption>The scroll, with the engagement on it</figcaption></figure></a>
+    <a class="shot" href="invites/scroll-artwork-family.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="invites/scroll-artwork-family.jpg" alt="Artwork: the families" loading="lazy"><figcaption>Artwork: the families</figcaption></figure></a>
+    <a class="shot" href="invites/scroll-artwork-engagement.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="invites/scroll-artwork-engagement.jpg" alt="Artwork: the engagement" loading="lazy"><figcaption>Artwork: the engagement</figcaption></figure></a>
+  </div>
+  <p class="sub" style="margin-top:14px">Printing samples, the Telugu spelling check and the guest list are on <a href="#todo" style="color:var(--brass);font-weight:650">Decisions &amp; to-dos</a>.</p>
+</section>
+
 
 <section class="page" id="tab-outfits" role="tabpanel" aria-labelledby="t-outfits" hidden>
   <div class="head-row">
@@ -1254,11 +1462,11 @@ footer .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(
       </div>
     </details>
     <details>
-      <summary>In scope and out of scope</summary>
+      <summary>What I'm asking for, and what's up to you</summary>
       <div class="sbody">
         <div class="cols">
-          <div class="box in"><h4>In scope</h4><ul><li>Stitching my references into one look per event</li><li>Scaling each element to the real space</li><li>Your creative input, and a reality check on my ideas</li><li>Element views with key sizes</li><li>3 welcome board graphics</li><li>One round of changes per event</li><li>A short handover call per main event</li></ul></div>
-          <div class="box out"><h4>Out of scope</h4><ul><li>Mood boards and design stories</li><li>Concepts from scratch</li><li>Material, flower or element lists</li><li>Pattern, skirting and stationery design</li><li>Technical or fabrication drawings</li><li>Finding, managing or paying vendors</li><li>Site visits or supervision</li></ul></div>
+          <div class="box in"><h4>What I'm asking for</h4><ul><li>Stitching my references into one look per event</li><li>Scaling each element to the real space</li><li>Your creative input, and a reality check on my ideas</li><li>Element views with key sizes</li><li>3 welcome board graphics</li><li>One round of changes per event</li><li>A short handover call per main event</li></ul></div>
+          <div class="box opt"><h4>Good to have, entirely your call</h4><p class="opt-note">None of these are part of what I'm asking for. If any of them feel right to you, they'd be a lovely bonus. You decide what you take on, and anything you'd rather leave is completely fine.</p><ul><li>Mood boards and design stories</li><li>Concepts from scratch</li><li>Material, flower or element lists</li><li>Pattern, skirting and stationery design</li><li>Technical or fabrication drawings</li><li>Help with finding or managing vendors</li><li>Site visits or supervision</li></ul></div>
         </div>
       </div>
     </details>
